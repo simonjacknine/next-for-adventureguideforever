@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: NEXT! for Adventure Guide Forever
+## Category: Quests
+## Notes: Select targets from Adventure Guide Forever with NEXT!.
+## Notes-deDE: Mit NEXT! Ziele aus Adventure Guide Forever auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: AdventureGuideForever
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Guide.lua
+Adapter.lua
+Plugin.lua

@@ -1,0 +1,35 @@
+{
+  "id": "adventureguideforever",
+  "displayName": "NEXT! for Adventure Guide Forever",
+  "repository": "simonjacknine/next-for-adventureguideforever",
+  "repositoryId": 1508643028,
+  "curseforgeProjectId": null,
+  "uploadStatus": "blocked",
+  "version": "1.0.0",
+  "channel": "alpha",
+  "versionScheme": "SemVer",
+  "tagPrefix": "v",
+  "artifactPrefix": "NextAdventureGuide",
+  "directory": "NextAdventureGuide",
+  "toc": "NextAdventureGuide.toc",
+  "runtime": ["Guide.lua", "Adapter.lua", "Plugin.lua"],
+  "generated": ["GazetteProvider.lua"],
+  "licenses": ["LICENSE"],
+  "assets": [],
+  "requiredProductIds": ["core", "connect"],
+  "requiredDependencies": {
+    "core": {"directory": "QuestTargets", "curseforgeProjectId": 1709717, "slug": "next"},
+    "connect": {"directory": "NextConnect", "curseforgeProjectId": null, "slug": null}
+  },
+  "host": "AdventureGuideForever",
+  "apiExports": {},
+  "apiRequires": {"connect": {"major": 1, "minMinor": 0}},
+  "requiredCapabilities": ["targetSource"],
+  "optionalDependencies": ["addon-gazette"],
+  "flavors": {
+    "Forever": {"build": "1.60.1.71619", "interface": 16001, "gameVersionTypeID": 88568}
+  },
+  "changelog": "CHANGELOG.md",
+  "locales": ["deDE", "enUS", "esES", "esMX", "frFR", "itIT", "jaJP", "koKR", "ptBR", "ruRU", "trTR", "zhCN", "zhTW"],
+  "tests": ["runtime", "compatibility", "localization", "release"]
+}
